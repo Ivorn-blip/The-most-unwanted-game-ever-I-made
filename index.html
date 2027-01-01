@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#172b3b" />
+    <title>Little City Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <div class="brand"><span class="brand-icon">☀</span><div><p class="eyebrow">A tiny open-world game</p><h1>Little City Explorer</h1></div></div>
+        <div class="stats"><div class="stat location"><span>⌖</span><strong id="place">Sunnyvale</strong><small>YOUR LOCATION</small></div><div class="stat life-stat"><span aria-hidden="true">🍺</span><div class="life-info"><strong>100%</strong><small>PLAYER LIFE</small><div class="life-track" role="meter" aria-label="Player life" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"><i></i></div></div></div></div>
+      </header>
+      <section class="game-card" aria-label="City exploration game">
+        <div class="canvas-wrap"><canvas id="game" aria-label="Explore the city using the arrow keys or touch controls"></canvas>
+          <div class="welcome" id="welcome"><span class="welcome-icon">🗺️</span><strong>Your little city is waiting</strong><span>Take a stroll and discover the neighborhood.</span><button id="startButton">Let’s explore <span>→</span></button></div>
+          <div class="toast" id="toast" aria-live="polite"></div>
+          <button class="vehicle-action" id="vehicleButton" type="button" disabled>Enter car</button>
+          <button class="challenge-icon" id="challengeButton" type="button" aria-label="Start challenge" title="Start challenge"><span aria-hidden="true">⚑</span><span class="sr-only" id="challengeStatus" aria-live="polite">Optional · reach the fields in 45 seconds</span></button>
+        </div>
+        <footer class="game-footer"><div class="hint"><span class="key-hint">↑ ↓ ← →</span><span><b>W A S D</b> walk · <b>E</b> car</span></div><div class="player-actions"><label class="speed-control" for="speedSlider"><span>Speed</span><input id="speedSlider" type="range" min="100" max="320" value="205" aria-label="Player speed"><output id="speedValue" for="speedSlider">205</output></label><button class="action-button" id="jumpButton" type="button" title="Jump (Space)">Jump 🦘</button><button class="action-button" id="runButton" type="button" aria-pressed="false" title="Toggle running (Shift)">Run 👟</button></div><button class="tilt-toggle" id="tiltButton" type="button" aria-pressed="false">Enable tilt</button><span class="footer-note">Take your time. Enjoy the day!</span></footer>
+      </section>
+      <nav class="touch-controls" aria-label="Touch movement controls">
+        <button class="control up" data-dir="up" aria-label="Move up">▲</button><button class="control left" data-dir="left" aria-label="Move left">◀</button><button class="control down" data-dir="down" aria-label="Move down">▼</button><button class="control right" data-dir="right" aria-label="Move right">▶</button>
+      </nav>
+      <p class="mobile-tip">Use the arrows to explore your city</p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
